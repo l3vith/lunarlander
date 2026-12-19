@@ -2,4 +2,4 @@
 
 ## Demo
 
-[Watch the LunarLander demo](demo.mp4)
+![LunarLander demo](demo.gif)
